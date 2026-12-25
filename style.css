@@ -1,0 +1,13 @@
+
+:root{color-scheme:light;--ink:#281642;--purple:#7938dc;--paper:#fff9f3;--line:#eadff4}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 system-ui,-apple-system,sans-serif}
+a{color:#6630ba;text-underline-offset:4px}a:focus-visible,summary:focus-visible{outline:3px solid #d091ff;outline-offset:5px}
+header,main,footer{max-width:1080px;margin:auto;padding:28px}header{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;text-decoration:none;color:var(--ink)}.brand img{width:48px;height:48px;border-radius:12px}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}.hero{text-align:center;padding:35px 0 25px}.eyebrow{letter-spacing:.13em;text-transform:uppercase;font-size:13px;font-weight:800;color:#8155a9}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.08;letter-spacing:-.04em;margin:20px 0}h2{font-size:26px;line-height:1.25;margin-top:1.8em}.lead{font-size:22px;max-width:700px;margin:0 auto}
+.friends{display:flex;justify-content:center;align-items:end;gap:12px;margin:25px auto;max-width:760px}.friends img{width:30%;height:240px;object-fit:contain;filter:drop-shadow(0 10px 15px #8654a524)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:32px 0}.card{background:white;border:1px solid var(--line);border-radius:24px;padding:24px}.card h2{margin:0 0 12px;font-size:22px}
+.document{max-width:780px}.document h1{font-size:44px}.document p{margin:16px 0}.muted{color:#705e80;font-size:15px}.draft{padding:14px 20px;background:#fff0d6;border:1px solid #e6ca94;border-radius:16px;font-size:15px}
+details{padding:18px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:700}footer{border-top:1px solid var(--line);font-size:14px;color:#705e80;margin-top:35px}
+@media(max-width:650px){header{align-items:flex-start;flex-direction:column;gap:14px}header,main,footer{padding:22px}.grid{grid-template-columns:1fr}.friends img{height:170px}.lead{font-size:19px}.document h1{font-size:36px}}
